@@ -1,4 +1,5 @@
 # SaaS AI-readiness benchmark
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25388502.svg)](https://doi.org/10.5281/zenodo.25388502)
 
 Homepage machine-readability scores for 40 SaaS sites — 20 in the US market, 20 in the Chinese market — measured with the same 15 checks, one run per site.
 
