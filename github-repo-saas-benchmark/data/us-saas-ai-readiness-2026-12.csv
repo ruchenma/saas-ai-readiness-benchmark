@@ -1,0 +1,21 @@
+rank,site,category,total,technical,structure,content,llms_txt,json_ld,organization_schema,faq_schema,h1_count,image_alt_pct,crawlers_blocked,scanned_at
+1,rippling.com,HR and payroll,98,100,93,100,yes,yes,yes,no,1,98,none,2026-12-08
+2,lattice.com,People management,96,100,87,100,yes,yes,yes,no,1,83,none,2026-12-08
+3,postmarkapp.com,Transactional email,96,100,87,100,yes,yes,yes,no,1,84,none,2026-12-08
+4,ironcladapp.com,Contract management,96,100,87,100,yes,yes,yes,no,1,98,none,2026-12-08
+5,ramp.com,Spend management,95,100,93,92,yes,yes,yes,no,1,95,none,2026-12-08
+6,close.com,CRM,93,100,87,92,yes,yes,yes,no,1,59,none,2026-12-08
+7,customer.io,Marketing automation,93,100,87,92,yes,yes,yes,no,1,100,none,2026-12-08
+8,asana.com,Project management,93,100,87,92,yes,yes,yes,no,1,63,none,2026-12-08
+9,sentry.io,Error monitoring,93,100,87,92,yes,yes,yes,no,1,100,none,2026-12-08
+10,railway.com,Platform as a service,93,100,87,92,yes,yes,yes,no,1,52,none,2026-12-08
+11,servicetitan.com,Field service,91,100,78,92,yes,yes,yes,no,9,58,none,2026-12-08
+12,helpscout.com,Customer support,90,100,87,83,yes,yes,no,no,1,50,none,2026-12-08
+13,loom.com,Async video,87,73,87,100,yes,yes,no,no,1,88,GPTBot,2026-12-08
+14,formstack.com,Forms and workflows,87,100,78,83,yes,yes,yes,no,5,53,none,2026-12-08
+15,amplitude.com,Product analytics,86,73,93,92,yes,yes,yes,no,1,47,Bytespider,2026-12-08
+16,docusign.com,E-signature,78,100,77,58,no,yes,yes,no,0,80,none,2026-12-08
+17,airtable.com,No-code database,73,100,60,58,no,no,no,no,1,90,none,2026-12-08
+18,webflow.com,Website builder,73,87,85,50,no,yes,yes,no,2,19,none,2026-12-08
+19,calendly.com,Scheduling,64,53,93,50,yes,yes,yes,no,1,1,CCBot,2026-12-08
+20,coda.io,Docs and collaboration,64,80,60,50,no,no,no,no,1,13,none,2026-12-08
